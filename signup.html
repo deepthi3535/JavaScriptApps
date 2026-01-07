@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <script src="signupvalidate.js"></script>
+</head>
+<body>
+<div align="center">
+<form onsubmit="return validate()" action="success.html">
+
+    <label>UserName :</label>
+    <input type="text" id="username" name="user_name">
+    <br><br>
+
+    <label>Password :</label>
+    <input type="password" id="password" name="password">
+    <span class="eye" onclick="togglePassword()">👁</span>
+    <br><br>
+    
+
+    <label>Confirm Password :</label>
+    <input type="password" id="cnfpass" name="confpassword">
+    <span class="eye" onclick="togglePassword()">👁</span>
+    <br><br>
+    
+
+    <label>E-mail :</label>
+    <input type="email" id="email" name="e_mail">
+    <br><br>
+    
+    <label>Select Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+   
+    <label>Enter Mobile Number:</label>
+    <input type="tel" id="mobile" name="mobile_no">
+    <br><br>
+
+    
+    <label>Enter DOB:</label>
+    <input type="date" id="dob" name="dob">
+    <br><br>
+
+   
+    <label>Enter Address:</label>
+    <textarea id="address" name="address" rows="4" cols="30"></textarea>
+    <br><br>
+
+    
+    <label>Select Qualification:</label>
+    <select id="qualification" name="qualification">
+    <option value="">Select</option>
+    <option value="BTech">B.Tech</option>
+    <option value="MCA">MCA</option>
+    <option value="MBA">MBA</option>
+    </select>
+    <br><br>
+
+   
+    <label>Choose your Skills:</label>
+    <select id="skills" name="skills" multiple>
+    <option>Java</option>
+    <option>HTML5</option>
+    <option>CSS3</option>
+    <option>JavaScript</option>
+    </select>
+    <br><br>
+
+    
+    <label>Preferred Shift:</label>
+    <input type="checkbox" name="shift" value="Day"> DayShift
+    <input type="checkbox" name="shift" value="Night"> NightShift
+    <input type="checkbox" name="shift" value="Both"> Day/Night
+    <br><br>
+
+    
+    <label>Upload your resume:</label>
+    <input type="file" name="resume">
+<br><br>
+
+
+    <input type="submit" value="Register">
+
+</form>
+</div>
+
+</body>
+</html>
